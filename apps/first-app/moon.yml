@@ -1,0 +1,9 @@
+tasks:
+  lint:
+    command: 'bun run lint'
+  format:
+    command: 'bun run format'
+  dev:
+    command: 'bun dev'
+  build:
+    command: 'bun run build'
