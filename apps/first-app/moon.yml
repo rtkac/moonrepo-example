@@ -4,6 +4,6 @@ tasks:
   format:
     command: 'bun run format'
   dev:
-    command: 'bun dev'
+    command: 'bun run dev'
   build:
     command: 'bun run build'
