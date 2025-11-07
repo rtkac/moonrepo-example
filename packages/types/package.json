@@ -12,11 +12,5 @@
     "build": "bun build ./src/index.ts --outdir ./dist --target bun",
     "lint": "bunx oxlint",
     "format": "bunx prettier --write src"
-  },
-  "devDependencies": {
-    "@types/bun": "latest"
-  },
-  "peerDependencies": {
-    "typescript": "^5"
   }
 }
