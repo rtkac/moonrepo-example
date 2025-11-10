@@ -12,7 +12,7 @@ To build:
 bun run build
 ```
 
-To start dev:
+To start app development:
 
 ```bash
 bun moon run {app-name}:dev
